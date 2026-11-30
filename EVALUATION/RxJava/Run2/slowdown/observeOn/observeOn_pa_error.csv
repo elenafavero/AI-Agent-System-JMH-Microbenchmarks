@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./RxJava/Run2/slowdown/observeOn/observeOn_baseline_ready.csv]
+# files 2 = [./RxJava/Run2/slowdown/observeOn/observeOn_slowdown_error_ready.csv]
+
+io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;;itemCount=10;3.405663e+04;3.666831e+04;0.99;2.830365e+04;3.117939e+04;0.99;8.209016e-01;8.503090e-01;0.99
+#Total execution took 14.222083ms

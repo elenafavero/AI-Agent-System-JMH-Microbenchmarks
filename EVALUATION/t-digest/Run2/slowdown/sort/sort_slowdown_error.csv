@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;1;1;thrpt;ops/s;1;2,344356e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;1;2;thrpt;ops/s;1;2,339260e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;1;3;thrpt;ops/s;1;2,320070e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;1;4;thrpt;ops/s;1;2,329713e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;1;5;thrpt;ops/s;1;2,326418e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;2;1;thrpt;ops/s;1;2,405120e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;2;2;thrpt;ops/s;1;2,399267e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;2;3;thrpt;ops/s;1;2,326800e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;2;4;thrpt;ops/s;1;2,383951e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;2;5;thrpt;ops/s;1;2,396801e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;3;1;thrpt;ops/s;1;2,326626e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;3;2;thrpt;ops/s;1;2,317368e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;3;3;thrpt;ops/s;1;2,330938e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;3;4;thrpt;ops/s;1;2,318831e+05
+t-digest;1.0.0;com.tdunning.math.stats.SortSort_WithIntarrayDoublearray.sort;itemCount=128;m1;1;3;5;thrpt;ops/s;1;2,327770e+05

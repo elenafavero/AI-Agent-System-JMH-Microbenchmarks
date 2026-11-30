@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;1;1;thrpt;ops/s;1;5,028522e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;1;2;thrpt;ops/s;1;5,029024e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;1;3;thrpt;ops/s;1;5,041021e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;1;4;thrpt;ops/s;1;5,094176e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;1;5;thrpt;ops/s;1;5,131103e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;2;1;thrpt;ops/s;1;5,088454e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;2;2;thrpt;ops/s;1;5,152412e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;2;3;thrpt;ops/s;1;5,130242e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;2;4;thrpt;ops/s;1;5,173243e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;2;5;thrpt;ops/s;1;5,168018e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;3;1;thrpt;ops/s;1;4,777027e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;3;2;thrpt;ops/s;1;4,809925e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;3;3;thrpt;ops/s;1;4,776814e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;3;4;thrpt;ops/s;1;4,756104e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;itemCount=10;m1;1;3;5;thrpt;ops/s;1;4,754461e+05

@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./t-digest/Run1/slowdown/cdf/cdf_baseline_ready.csv]
+# files 2 = [./t-digest/Run1/slowdown/cdf/cdf_slowdown_10%_ready.csv]
+
+com.tdunning.math.stats.MergingDigestCdf_WithDouble.cdf;;compression=50.0,itemCount=100;1.367774e+05;1.379306e+05;0.99;1.146889e+04;1.168985e+04;0.99;8.379439e-02;8.475167e-02;0.99
+#Total execution took 16.082709ms

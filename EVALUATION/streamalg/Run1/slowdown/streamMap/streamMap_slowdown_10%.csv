@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;1;1;thrpt;ops/s;1;5,519665e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;1;2;thrpt;ops/s;1;5,488099e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;1;3;thrpt;ops/s;1;5,481875e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;1;4;thrpt;ops/s;1;5,500715e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;1;5;thrpt;ops/s;1;5,511974e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;2;1;thrpt;ops/s;1;5,463424e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;2;2;thrpt;ops/s;1;5,479371e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;2;3;thrpt;ops/s;1;5,504363e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;2;4;thrpt;ops/s;1;5,513005e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;2;5;thrpt;ops/s;1;5,472919e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;3;1;thrpt;ops/s;1;5,495687e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;3;2;thrpt;ops/s;1;5,492948e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;3;3;thrpt;ops/s;1;5,498957e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;3;4;thrpt;ops/s;1;5,479132e+06
+streamalg;1.0.0;streams.fold.StreamMap_WithFunction.map;itemCount=10;m1;1;3;5;thrpt;ops/s;1;5,484597e+06

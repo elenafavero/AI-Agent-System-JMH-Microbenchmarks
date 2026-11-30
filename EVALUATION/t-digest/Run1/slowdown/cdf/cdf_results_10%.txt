@@ -1,0 +1,9 @@
+--- STATYSTICAL ANALYSIS (Bootstrap): Threshold 5% ---
+
+Benchmark: cdf
+Configuration: [compression=50.0, itemCount=100]
+ -> Original Mean: 137438.13 ops/s | Mutated Mean: 11625.62 ops/s
+ -> 99% RCI: [0.0840, 0.0851]
+ -> Bug Size: 91.49%
+VERDICT -> [KILLED]  The benchmark is sensitive to the mutant!
+------------------------------------------------------------

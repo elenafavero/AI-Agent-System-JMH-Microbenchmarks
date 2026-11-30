@@ -1,0 +1,73 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tdunning.math.stats.TDigestAdd_WithDouble.add",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 3,
+        "jvm" : "/usr/lib/jvm/java-17-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "17.0.18",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "17.0.18+8-Ubuntu-122.04.1",
+        "warmupIterations" : 5,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "compression" : "50.0",
+            "itemCount" : "100"
+        },
+        "primaryMetric" : {
+            "score" : 92111.28681535709,
+            "scoreError" : 737.7240354525671,
+            "scoreConfidence" : [
+                91373.56277990452,
+                92849.01085080966
+            ],
+            "scorePercentiles" : {
+                "0.0" : 90793.23560023062,
+                "50.0" : 92351.49322470992,
+                "90.0" : 92906.19665600151,
+                "95.0" : 93004.60123978031,
+                "99.0" : 93004.60123978031,
+                "99.9" : 93004.60123978031,
+                "99.99" : 93004.60123978031,
+                "99.999" : 93004.60123978031,
+                "99.9999" : 93004.60123978031,
+                "100.0" : 93004.60123978031
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    92403.56417678502,
+                    92351.49322470992,
+                    92072.00126287313,
+                    92302.02173588428,
+                    92440.21018468993
+                ],
+                [
+                    91679.22783361562,
+                    90793.23560023062,
+                    90824.9086287953,
+                    91471.51117917172,
+                    91615.07678505339
+                ],
+                [
+                    92754.03760452419,
+                    92571.83346184081,
+                    92840.59360014899,
+                    92544.98571225296,
+                    93004.60123978031
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

@@ -1,0 +1,9 @@
+--- STATYSTICAL ANALYSIS (Bootstrap): Threshold 5% ---
+
+Benchmark: fromCallable
+Configuration: [work=10]
+ -> Original Mean: 22753592.96 ops/s | Mutated Mean: 12628724.96 ops/s
+ -> 99% RCI: [0.5516, 0.5588]
+ -> Bug Size: 44.12%
+VERDICT -> [KILLED]  The benchmark is sensitive to the mutant!
+------------------------------------------------------------

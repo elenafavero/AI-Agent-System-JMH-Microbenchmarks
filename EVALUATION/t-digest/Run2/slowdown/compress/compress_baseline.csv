@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;1;1;thrpt;ops/s;1;1,873874e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;1;2;thrpt;ops/s;1;1,859223e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;1;3;thrpt;ops/s;1;1,869030e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;1;4;thrpt;ops/s;1;1,861603e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;1;5;thrpt;ops/s;1;1,865454e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;2;1;thrpt;ops/s;1;1,839247e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;2;2;thrpt;ops/s;1;1,831236e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;2;3;thrpt;ops/s;1;1,833158e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;2;4;thrpt;ops/s;1;1,830389e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;2;5;thrpt;ops/s;1;1,826105e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;3;1;thrpt;ops/s;1;1,853126e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;3;2;thrpt;ops/s;1;1,812144e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;3;3;thrpt;ops/s;1;1,865155e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;3;4;thrpt;ops/s;1;1,860065e+04
+t-digest;1.0.0;com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress;compression=50.0,itemCount=100;m1;1;3;5;thrpt;ops/s;1;1,871196e+04

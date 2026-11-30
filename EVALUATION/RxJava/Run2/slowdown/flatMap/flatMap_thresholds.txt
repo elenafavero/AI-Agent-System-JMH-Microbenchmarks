@@ -1,0 +1,10 @@
+=== RECONTO SLOWDOWNS GENERATI ===
+
+Benchmark: flatMap
+Configurazione: [itemCount=10]
+  -> Score (Throughput): 4708.2453 ops/s (Error: ±20.4474)
+  -> perc_error (scoreError / score): 0.004343 (0.4343%)
+  -> seconds_for_invocation (1 / score): 0.000212393351 s
+  -> slowdown_10% : 21239 ns
+  -> slowdown_error (perc_error * 3): 2767 ns
+--------------------------------------------------

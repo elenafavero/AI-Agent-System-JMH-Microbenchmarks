@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./streamalg/Run1/slowdown/streamMap/streamMap_baseline_ready.csv]
+# files 2 = [./streamalg/Run1/slowdown/streamMap/streamMap_slowdown_10%_ready.csv]
+
+streams.fold.StreamMap_WithFunction.map;;itemCount=10;1.331573e+07;1.339893e+07;0.99;5.480938e+06;5.512085e+06;0.99;4.109394e-01;4.116639e-01;0.99
+#Total execution took 14.312958ms

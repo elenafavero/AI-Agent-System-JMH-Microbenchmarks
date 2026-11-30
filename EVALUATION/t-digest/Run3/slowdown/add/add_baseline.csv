@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;1;1;thrpt;ops/s;1;9,240356e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;1;2;thrpt;ops/s;1;9,235149e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;1;3;thrpt;ops/s;1;9,207200e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;1;4;thrpt;ops/s;1;9,230202e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;1;5;thrpt;ops/s;1;9,244021e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;2;1;thrpt;ops/s;1;9,167923e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;2;2;thrpt;ops/s;1;9,079324e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;2;3;thrpt;ops/s;1;9,082491e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;2;4;thrpt;ops/s;1;9,147151e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;2;5;thrpt;ops/s;1;9,161508e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;3;1;thrpt;ops/s;1;9,275404e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;3;2;thrpt;ops/s;1;9,257183e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;3;3;thrpt;ops/s;1;9,284059e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;3;4;thrpt;ops/s;1;9,254499e+04
+t-digest;1.0.0;com.tdunning.math.stats.TDigestAdd_WithDouble.add;compression=50.0,itemCount=100;m1;1;3;5;thrpt;ops/s;1;9,300460e+04

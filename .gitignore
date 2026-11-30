@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.dist/
+.build/
+.venv/
+venv/
+.env
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+.idea/
+.project
+.classpath
+.settings/
+
+# JMH
+jmh-result.json
+jmh-result.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Generated microbenchmarks
+selected_methods.txt
+log.txt
+node_modules
+
+# SSH Key for the VM (mutation testing)
+naiss504.pem

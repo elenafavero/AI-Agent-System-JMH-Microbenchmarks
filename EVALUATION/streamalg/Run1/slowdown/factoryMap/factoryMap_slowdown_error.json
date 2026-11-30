@@ -1,0 +1,74 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "streams.factories.ExecFutureFactoryMap_WithFunctionApp.map",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 3,
+        "jvm" : "/usr/lib/jvm/java-17-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-javaagent:aspectjweaver.jar",
+            "-DslowdownNanos=6"
+        ],
+        "jdkVersion" : "17.0.18",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "17.0.18+8-Ubuntu-122.04.1",
+        "warmupIterations" : 5,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "itemCount" : "10"
+        },
+        "primaryMetric" : {
+            "score" : 3761933.2452602456,
+            "scoreError" : 117866.92369650582,
+            "scoreConfidence" : [
+                3644066.32156374,
+                3879800.1689567515
+            ],
+            "scorePercentiles" : {
+                "0.0" : 3607140.809082911,
+                "50.0" : 3733206.79043378,
+                "90.0" : 3932311.032900522,
+                "95.0" : 3935788.63296343,
+                "99.0" : 3935788.63296343,
+                "99.9" : 3935788.63296343,
+                "99.99" : 3935788.63296343,
+                "99.999" : 3935788.63296343,
+                "99.9999" : 3935788.63296343,
+                "100.0" : 3935788.63296343
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    3703957.083581991,
+                    3683942.3847715445,
+                    3764300.157201286,
+                    3738917.825370749,
+                    3733206.79043378
+                ],
+                [
+                    3929992.6328585832,
+                    3884687.704606425,
+                    3935788.63296343,
+                    3906178.873962887,
+                    3851046.163423701
+                ],
+                [
+                    3695193.728441325,
+                    3679596.601308238,
+                    3607140.809082911,
+                    3664323.4664233993,
+                    3650725.8244734295
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

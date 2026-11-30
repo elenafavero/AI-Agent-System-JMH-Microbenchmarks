@@ -1,0 +1,10 @@
+=== RECONTO SLOWDOWNS GENERATI ===
+
+Benchmark: switchMap
+Configurazione: [itemCount=10]
+  -> Score (Throughput): 499403.6480 ops/s (Error: ±17855.7794)
+  -> perc_error (scoreError / score): 0.035754 (3.5754%)
+  -> seconds_for_invocation (1 / score): 0.000002002388 s
+  -> slowdown_10% : 200 ns
+  -> slowdown_error (perc_error * 3): 215 ns
+--------------------------------------------------

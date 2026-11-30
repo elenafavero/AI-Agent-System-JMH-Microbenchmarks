@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./RxJava/Run2/slowdown/switchMap/switchMap_baseline_ready.csv]
+# files 2 = [./RxJava/Run2/slowdown/switchMap/switchMap_slowdown_error_ready.csv]
+
+io.reactivex.rxjava3.core.FlowableSwitchmap_WithFunction.switchMap;;itemCount=10;4.862559e+05;5.151876e+05;0.99;4.387816e+05;4.469762e+05;0.99;8.676092e-01;9.032764e-01;0.99
+#Total execution took 13.362292ms

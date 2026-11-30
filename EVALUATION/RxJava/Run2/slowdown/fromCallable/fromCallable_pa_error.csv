@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./RxJava/Run2/slowdown/fromCallable/fromCallable_baseline_ready.csv]
+# files 2 = [./RxJava/Run2/slowdown/fromCallable/fromCallable_slowdown_error_ready.csv]
+
+io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;;work=10;2.259790e+07;2.296494e+07;0.99;0.000000e+00;0.000000e+00;0.00;0.000000e+00;0.000000e+00;0.00
+#Total execution took 6.841833ms

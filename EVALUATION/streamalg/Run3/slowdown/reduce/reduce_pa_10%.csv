@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./streamalg/Run3/slowdown/reduce/reduce_baseline_ready.csv]
+# files 2 = [./streamalg/Run3/slowdown/reduce/reduce_slowdown_10%_ready.csv]
+
+streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;;itemCount=10;1.517605e+07;1.540421e+07;0.99;8.066012e+06;8.149786e+06;0.99;5.276260e-01;5.316260e-01;0.99
+#Total execution took 13.037292ms

@@ -1,0 +1,13 @@
+Benchmark  (tokens)  Mode  Cnt      Score     Error  Units
+                  1  avgt   15      6.333 ±   0.352  ns/op
+                 10  avgt   15     22.315 ±   0.037  ns/op
+                100  avgt   15    264.767 ±   0.267  ns/op
+               1000  avgt   15   2701.841 ±  16.259  ns/op
+              10000  avgt   15  27064.294 ± 188.980  ns/op
+
+tokens=1000  → 2701.841 / 1000  = 2.702 ns/token
+tokens=10000 → 27064.294 / 10000 = 2.706 ns/token
+
+media ≈ 2.704 ns/token
+
+tokens = targetNanos / 2.704

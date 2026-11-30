@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./RxJava/Run2/slowdown/flatMap/flatMap_baseline_ready.csv]
+# files 2 = [./RxJava/Run2/slowdown/flatMap/flatMap_slowdown_10%_ready.csv]
+
+io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;;itemCount=10;4.679557e+03;4.726077e+03;0.99;4.249244e+03;4.288897e+03;0.99;9.074032e-01;9.085537e-01;0.99
+#Total execution took 13.999083ms

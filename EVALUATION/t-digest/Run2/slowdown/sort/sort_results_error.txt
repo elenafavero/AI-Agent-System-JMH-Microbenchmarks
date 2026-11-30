@@ -1,0 +1,9 @@
+--- STATYSTICAL ANALYSIS (Bootstrap): Threshold 5% ---
+
+Benchmark: sort
+Configuration: [itemCount=128]
+ -> Original Mean: 245076.35 ops/s | Mutated Mean: 234621.94 ops/s
+ -> 99% RCI: [0.9471, 0.9695]
+ -> Bug Size: 3.05%
+VERDICT -> [SURVIVED] Confused slowing down in the noise.
+------------------------------------------------------------

@@ -1,0 +1,10 @@
+=== RECONTO SLOWDOWNS GENERATI ===
+
+Benchmark: quantile
+Configurazione: [compression=50.0, itemCount=100, q=0.01]
+  -> Score (Throughput): 77700764.6524 ops/s (Error: ±386933.3322)
+  -> perc_error (scoreError / score): 0.004980 (0.4980%)
+  -> seconds_for_invocation (1 / score): 0.000000012870 s
+  -> slowdown_10% : 1 ns
+  -> slowdown_error (perc_error * 3): 0 ns
+--------------------------------------------------

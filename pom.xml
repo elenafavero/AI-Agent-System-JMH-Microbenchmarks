@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <!--
+    This pom.xml is a parent aggregator: it doesn’t compile code itself, it just organizes the build of multiple modules.
+    By having a parent POM, Maven knows the dependency order and ensures that your Generated_Benchmarks module uses the local 
+    compiled RxJava rather than fetching a remote library.
+    -->
+
+    <groupId>com.elena.thesis</groupId>
+    <artifactId>microbenchmarks-parent</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging> <!-- this tells Maven that this project does not produce a jar itself, it’s a parent aggregator for other modules -->
+
+    <!-- modules section defines child projects (submodules) of this parent -->
+    <modules>
+        <!-- These 2 names must match the folder names exactly (RxJava/ and Generated_Benchmarks/ in ./Microbenchmarks) -->
+        <!-- Maven will build these in order, so RxJava is built first, then Generated_Benchmarks -->
+        <!-- This allows Generated_Benchmarks to depend on the compiled RxJava module without fetching it from the internet -->
+        <module>RxJava</module> <!-- This is the module containing the original RxJava code, needed for compilation -->
+        <module>Generated_Benchmarks</module> <!-- This is the module where the generated benchmarks are located -->
+    </modules>
+
+</project>

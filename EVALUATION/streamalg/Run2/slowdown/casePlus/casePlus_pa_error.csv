@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./streamalg/Run2/slowdown/casePlus/casePlus_baseline_ready.csv]
+# files 2 = [./streamalg/Run2/slowdown/casePlus/casePlus_slowdown_error_ready.csv]
+
+gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;;itemCount=10;3.203609e+06;3.424043e+06;0.99;5.641777e+05;5.799337e+05;0.99;1.693963e-01;1.774828e-01;0.99
+#Total execution took 14.240583ms

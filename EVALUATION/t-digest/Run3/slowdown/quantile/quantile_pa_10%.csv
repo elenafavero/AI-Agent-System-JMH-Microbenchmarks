@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./t-digest/Run3/slowdown/quantile/quantile_baseline_ready.csv]
+# files 2 = [./t-digest/Run3/slowdown/quantile/quantile_slowdown_10%_ready.csv]
+
+com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;;compression=50.0,itemCount=100,q=0.01;7.739280e+07;7.789354e+07;0.99;1.545681e+07;1.644138e+07;0.99;1.997155e-01;2.110750e-01;0.99
+#Total execution took 14.777333ms

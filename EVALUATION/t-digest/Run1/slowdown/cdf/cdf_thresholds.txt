@@ -1,0 +1,10 @@
+=== RECONTO SLOWDOWNS GENERATI ===
+
+Benchmark: cdf
+Configurazione: [compression=50.0, itemCount=100]
+  -> Score (Throughput): 137438.1313 ops/s (Error: ±759.0142)
+  -> perc_error (scoreError / score): 0.005523 (0.5523%)
+  -> seconds_for_invocation (1 / score): 0.000007276001 s
+  -> slowdown_10% : 728 ns
+  -> slowdown_error (perc_error * 3): 121 ns
+--------------------------------------------------

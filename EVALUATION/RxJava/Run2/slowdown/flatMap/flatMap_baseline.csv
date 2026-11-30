@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;1;1;thrpt;ops/s;1;4,669409e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;1;2;thrpt;ops/s;1;4,720148e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;1;3;thrpt;ops/s;1;4,708834e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;1;4;thrpt;ops/s;1;4,719183e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;1;5;thrpt;ops/s;1;4,712053e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;2;1;thrpt;ops/s;1;4,680606e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;2;2;thrpt;ops/s;1;4,714970e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;2;3;thrpt;ops/s;1;4,730825e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;2;4;thrpt;ops/s;1;4,726882e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;2;5;thrpt;ops/s;1;4,706029e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;3;1;thrpt;ops/s;1;4,674697e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;3;2;thrpt;ops/s;1;4,723373e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;3;3;thrpt;ops/s;1;4,708103e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;3;4;thrpt;ops/s;1;4,725206e+03
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableFlatmap_WithFunction.flatMap;itemCount=10;m1;1;3;5;thrpt;ops/s;1;4,703362e+03

@@ -1,0 +1,10 @@
+<!DOCTYPE aspectj PUBLIC "-//AspectJ//DTD//EN"
+    "http://www.eclipse.org/aspectj/dtd/aspectj.dtd">
+<aspectj>
+    <weaver options="-verbose -showWeaveInfo">
+        <include within="io.reactivex.rxjava3..*"/>
+    </weaver>
+    <aspects>
+        <aspect name="io.reactivex.rxjava3.core.SlowdownAspect"/>
+    </aspects>
+</aspectj>

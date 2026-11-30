@@ -1,0 +1,10 @@
+=== RECONTO SLOWDOWNS GENERATI ===
+
+Benchmark: casePlus
+Configurazione: [itemCount=10]
+  -> Score (Throughput): 3320253.5037 ops/s (Error: ±134187.7591)
+  -> perc_error (scoreError / score): 0.040415 (4.0415%)
+  -> seconds_for_invocation (1 / score): 0.000000301182 s
+  -> slowdown_10% : 30 ns
+  -> slowdown_error (perc_error * 3): 37 ns
+--------------------------------------------------

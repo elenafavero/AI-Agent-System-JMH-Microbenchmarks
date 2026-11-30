@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./RxJava/Run3/slowdown/groupBy/groupBy_baseline_ready.csv]
+# files 2 = [./RxJava/Run3/slowdown/groupBy/groupBy_slowdown_10%_ready.csv]
+
+io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;;groupCount=2,itemCount=10;5.462548e+05;5.731000e+05;0.99;4.962009e+05;5.166520e+05;0.99;8.946489e-01;9.083495e-01;0.99
+#Total execution took 14.477625ms

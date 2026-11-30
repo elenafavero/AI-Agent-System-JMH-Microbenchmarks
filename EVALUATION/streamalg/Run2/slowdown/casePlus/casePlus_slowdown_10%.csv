@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;1;1;thrpt;ops/s;1;6,385512e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;1;2;thrpt;ops/s;1;6,404265e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;1;3;thrpt;ops/s;1;6,402745e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;1;4;thrpt;ops/s;1;6,328404e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;1;5;thrpt;ops/s;1;6,408765e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;2;1;thrpt;ops/s;1;6,464274e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;2;2;thrpt;ops/s;1;6,348341e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;2;3;thrpt;ops/s;1;6,457800e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;2;4;thrpt;ops/s;1;6,368181e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;2;5;thrpt;ops/s;1;6,464853e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;3;1;thrpt;ops/s;1;6,296923e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;3;2;thrpt;ops/s;1;6,155873e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;3;3;thrpt;ops/s;1;6,292590e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;3;4;thrpt;ops/s;1;6,299924e+05
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseplus_WithPlus.casePlus;itemCount=10;m1;1;3;5;thrpt;ops/s;1;6,316867e+05

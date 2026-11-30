@@ -1,0 +1,72 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "streams.factories.ExecFutureFactoryMap_WithFunctionApp.map",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 3,
+        "jvm" : "/usr/lib/jvm/java-17-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "17.0.18",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "17.0.18+8-Ubuntu-122.04.1",
+        "warmupIterations" : 5,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "itemCount" : "10"
+        },
+        "primaryMetric" : {
+            "score" : 5776325.752198688,
+            "scoreError" : 63382.24221305281,
+            "scoreConfidence" : [
+                5712943.509985635,
+                5839707.99441174
+            ],
+            "scorePercentiles" : {
+                "0.0" : 5613001.250250343,
+                "50.0" : 5784742.6014085645,
+                "90.0" : 5845143.686895891,
+                "95.0" : 5867533.67387033,
+                "99.0" : 5867533.67387033,
+                "99.9" : 5867533.67387033,
+                "99.99" : 5867533.67387033,
+                "99.999" : 5867533.67387033,
+                "99.9999" : 5867533.67387033,
+                "100.0" : 5867533.67387033
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    5689629.984477014,
+                    5759409.318256807,
+                    5771345.502980075,
+                    5760447.5427132845,
+                    5784742.6014085645
+                ],
+                [
+                    5867533.67387033,
+                    5830217.028912932,
+                    5800122.734391086,
+                    5613001.250250343,
+                    5809193.3247522265
+                ],
+                [
+                    5784697.114520854,
+                    5794217.81772669,
+                    5800901.806461062,
+                    5780678.941967199,
+                    5798747.6402918445
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

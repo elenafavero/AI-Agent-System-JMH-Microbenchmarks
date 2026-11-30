@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./t-digest/Run1/slowdown/add_doubleInt/add_doubleInt_baseline_ready.csv]
+# files 2 = [./t-digest/Run1/slowdown/add_doubleInt/add_doubleInt_slowdown_10%_ready.csv]
+
+com.tdunning.math.stats.AVLTreeDigestAdd_WithDoubleInt.add;;compression=50.0,itemCount=100,valueStep=0.1,weight=1;2.409795e+04;2.555010e+04;0.99;2.174828e+03;2.207129e+03;0.99;8.638534e-02;9.025327e-02;0.99
+#Total execution took 14.329542ms

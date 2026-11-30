@@ -1,0 +1,10 @@
+=== RECONTO SLOWDOWNS GENERATI ===
+
+Benchmark: fromCallable
+Configurazione: [work=10]
+  -> Score (Throughput): 22753592.9595 ops/s (Error: ±212612.2703)
+  -> perc_error (scoreError / score): 0.009344 (0.9344%)
+  -> seconds_for_invocation (1 / score): 0.000000043949 s
+  -> slowdown_10% : 4 ns
+  -> slowdown_error (perc_error * 3): 1 ns
+--------------------------------------------------

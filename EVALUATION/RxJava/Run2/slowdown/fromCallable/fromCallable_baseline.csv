@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;1;1;thrpt;ops/s;1;2,267717e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;1;2;thrpt;ops/s;1;2,286213e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;1;3;thrpt;ops/s;1;2,279629e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;1;4;thrpt;ops/s;1;2,260924e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;1;5;thrpt;ops/s;1;2,269460e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;2;1;thrpt;ops/s;1;2,307811e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;2;2;thrpt;ops/s;1;2,300312e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;2;3;thrpt;ops/s;1;2,290670e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;2;4;thrpt;ops/s;1;2,224830e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;2;5;thrpt;ops/s;1;2,294181e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;3;1;thrpt;ops/s;1;2,267224e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;3;2;thrpt;ops/s;1;2,272352e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;3;3;thrpt;ops/s;1;2,262242e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;3;4;thrpt;ops/s;1;2,277103e+07
+RxJava;1.0.0;io.reactivex.rxjava3.core.CompletableFromcallable_WithCallable.fromCallable;work=10;m1;1;3;5;thrpt;ops/s;1;2,269722e+07

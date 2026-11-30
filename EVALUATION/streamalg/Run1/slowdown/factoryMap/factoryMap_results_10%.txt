@@ -1,0 +1,9 @@
+--- STATYSTICAL ANALYSIS (Bootstrap): Threshold 5% ---
+
+Benchmark: map
+Configuration: [itemCount=10]
+ -> Original Mean: 5776325.75 ops/s | Mutated Mean: 3863582.45 ops/s
+ -> 99% RCI: [0.6614, 0.6764]
+ -> Bug Size: 32.36%
+VERDICT -> [KILLED]  The benchmark is sensitive to the mutant!
+------------------------------------------------------------

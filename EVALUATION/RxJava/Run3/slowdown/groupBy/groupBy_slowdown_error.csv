@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;1;1;thrpt;ops/s;1;5,062079e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;1;2;thrpt;ops/s;1;5,126247e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;1;3;thrpt;ops/s;1;5,101256e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;1;4;thrpt;ops/s;1;5,099190e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;1;5;thrpt;ops/s;1;5,116037e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;2;1;thrpt;ops/s;1;5,284296e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;2;2;thrpt;ops/s;1;5,238939e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;2;3;thrpt;ops/s;1;5,263572e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;2;4;thrpt;ops/s;1;5,179980e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;2;5;thrpt;ops/s;1;5,203328e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;3;1;thrpt;ops/s;1;5,174597e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;3;2;thrpt;ops/s;1;5,226328e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;3;3;thrpt;ops/s;1;5,218642e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;3;4;thrpt;ops/s;1;5,173299e+05
+RxJava;1.0.0;io.reactivex.rxjava3.core.ObservableGroupby_WithFunction.groupBy;groupCount=2,itemCount=10;m1;1;3;5;thrpt;ops/s;1;5,213294e+05

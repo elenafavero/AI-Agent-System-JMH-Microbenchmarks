@@ -1,0 +1,9 @@
+--- STATYSTICAL ANALYSIS (Bootstrap): Threshold 5% ---
+
+Benchmark: casePlus
+Configuration: [itemCount=10]
+ -> Original Mean: 3320253.50 ops/s | Mutated Mean: 635968.78 ops/s
+ -> 99% RCI: [0.1866, 0.1962]
+ -> Bug Size: 80.38%
+VERDICT -> [KILLED]  The benchmark is sensitive to the mutant!
+------------------------------------------------------------

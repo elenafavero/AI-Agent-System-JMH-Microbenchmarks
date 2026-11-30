@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./RxJava/Run2/slowdown/buffer/buffer_baseline_ready.csv]
+# files 2 = [./RxJava/Run2/slowdown/buffer/buffer_slowdown_10%_ready.csv]
+
+io.reactivex.rxjava3.core.FlowableBuffer_WithIntInt.buffer;;count=8,itemCount=1000,skip=4;2.364050e+04;2.396270e+04;0.99;2.155208e+04;2.205585e+04;0.99;9.116922e-01;9.204770e-01;0.99
+#Total execution took 22.817625ms

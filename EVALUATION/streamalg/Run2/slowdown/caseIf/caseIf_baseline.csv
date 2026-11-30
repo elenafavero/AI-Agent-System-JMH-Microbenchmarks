@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;1;1;thrpt;ops/s;1;8,563428e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;1;2;thrpt;ops/s;1;8,672465e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;1;3;thrpt;ops/s;1;8,616292e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;1;4;thrpt;ops/s;1;8,704667e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;1;5;thrpt;ops/s;1;8,552754e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;2;1;thrpt;ops/s;1;8,555051e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;2;2;thrpt;ops/s;1;8,615280e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;2;3;thrpt;ops/s;1;8,682648e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;2;4;thrpt;ops/s;1;8,581523e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;2;5;thrpt;ops/s;1;8,599809e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;3;1;thrpt;ops/s;1;8,584081e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;3;2;thrpt;ops/s;1;8,510407e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;3;3;thrpt;ops/s;1;8,637053e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;3;4;thrpt;ops/s;1;8,649818e+06
+streamalg;1.0.0;gadt.evaluator.EvalVisitorCaseif_WithIf.caseIf;itemCount=10;m1;1;3;5;thrpt;ops/s;1;8,541156e+06

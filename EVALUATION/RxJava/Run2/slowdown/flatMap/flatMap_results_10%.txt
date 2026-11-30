@@ -1,0 +1,9 @@
+--- STATYSTICAL ANALYSIS (Bootstrap): Threshold 5% ---
+
+Benchmark: flatMap
+Configuration: [itemCount=10]
+ -> Original Mean: 4708.25 ops/s | Mutated Mean: 4269.81 ops/s
+ -> 99% RCI: [0.9023, 0.9106]
+ -> Bug Size: 8.94%
+VERDICT -> [KILLED]  The benchmark is sensitive to the mutant!
+------------------------------------------------------------

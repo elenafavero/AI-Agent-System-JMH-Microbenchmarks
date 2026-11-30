@@ -1,0 +1,75 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tdunning.math.stats.AVLTreeDigestAdd_WithDoubleInt.add",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 3,
+        "jvm" : "/usr/lib/jvm/java-17-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+        ],
+        "jdkVersion" : "17.0.18",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "17.0.18+8-Ubuntu-122.04.1",
+        "warmupIterations" : 5,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "compression" : "50.0",
+            "itemCount" : "100",
+            "valueStep" : "0.1",
+            "weight" : "1"
+        },
+        "primaryMetric" : {
+            "score" : 24664.39430842225,
+            "scoreError" : 719.0950637286077,
+            "scoreConfidence" : [
+                23945.29924469364,
+                25383.489372150856
+            ],
+            "scorePercentiles" : {
+                "0.0" : 23923.167759718155,
+                "50.0" : 24600.613012201095,
+                "90.0" : 25590.985854885403,
+                "95.0" : 25629.38194255072,
+                "99.0" : 25629.38194255072,
+                "99.9" : 25629.38194255072,
+                "99.99" : 25629.38194255072,
+                "99.999" : 25629.38194255072,
+                "99.9999" : 25629.38194255072,
+                "100.0" : 25629.38194255072
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    25488.950699327743,
+                    25565.388463108524,
+                    25317.706473889306,
+                    25507.569874463697,
+                    25629.38194255072
+                ],
+                [
+                    24489.38607680726,
+                    24600.613012201095,
+                    23923.167759718155,
+                    24691.083420713825,
+                    24725.648164352013
+                ],
+                [
+                    24091.7540095694,
+                    23951.713924624186,
+                    23950.086543883684,
+                    24012.321924544893,
+                    24021.14233657929
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

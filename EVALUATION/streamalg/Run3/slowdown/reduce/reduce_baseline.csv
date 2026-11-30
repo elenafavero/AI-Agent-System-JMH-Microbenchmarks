@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;1;1;thrpt;ops/s;1;1,539081e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;1;2;thrpt;ops/s;1;1,537186e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;1;3;thrpt;ops/s;1;1,535945e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;1;4;thrpt;ops/s;1;1,538510e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;1;5;thrpt;ops/s;1;1,538731e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;2;1;thrpt;ops/s;1;1,540188e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;2;2;thrpt;ops/s;1;1,540072e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;2;3;thrpt;ops/s;1;1,502632e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;2;4;thrpt;ops/s;1;1,540055e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;2;5;thrpt;ops/s;1;1,533437e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;3;1;thrpt;ops/s;1;1,540964e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;3;2;thrpt;ops/s;1;1,541087e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;3;3;thrpt;ops/s;1;1,541235e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;3;4;thrpt;ops/s;1;1,540943e+07
+streamalg;1.0.0;streams.factories.ExecPushWithTakeFactoryReduce_WithObjectBinaryoperatorApp.reduce;itemCount=10;m1;1;3;5;thrpt;ops/s;1;1,539897e+07

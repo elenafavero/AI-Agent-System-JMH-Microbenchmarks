@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;1;1;thrpt;ops/s;1;3,687987e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;1;2;thrpt;ops/s;1;3,569334e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;1;3;thrpt;ops/s;1;3,696744e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;1;4;thrpt;ops/s;1;3,467125e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;1;5;thrpt;ops/s;1;3,582205e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;2;1;thrpt;ops/s;1;3,399916e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;2;2;thrpt;ops/s;1;3,524820e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;2;3;thrpt;ops/s;1;3,402326e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;2;4;thrpt;ops/s;1;3,523506e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;2;5;thrpt;ops/s;1;3,377712e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;3;1;thrpt;ops/s;1;3,360675e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;3;2;thrpt;ops/s;1;3,349993e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;3;3;thrpt;ops/s;1;3,449992e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;3;4;thrpt;ops/s;1;3,500738e+04
+RxJava;1.0.0;io.reactivex.rxjava3.core.FlowableObserveon_WithScheduler.observeOn;itemCount=10;m1;1;3;5;thrpt;ops/s;1;3,586085e+04

@@ -1,0 +1,75 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "com.tdunning.math.stats.AVLTreeDigestCompress_NoArgs.compress",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 3,
+        "jvm" : "/usr/lib/jvm/java-17-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-javaagent:aspectjweaver.jar",
+            "-DslowdownTokens=676"
+        ],
+        "jdkVersion" : "17.0.18",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "17.0.18+8-Ubuntu-122.04.1",
+        "warmupIterations" : 5,
+        "warmupTime" : "2 s",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 5,
+        "measurementTime" : "2 s",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "compression" : "50.0",
+            "itemCount" : "100"
+        },
+        "primaryMetric" : {
+            "score" : 18295.252923129276,
+            "scoreError" : 71.45090034390162,
+            "scoreConfidence" : [
+                18223.802022785374,
+                18366.703823473177
+            ],
+            "scorePercentiles" : {
+                "0.0" : 18119.464584707457,
+                "50.0" : 18302.910717930125,
+                "90.0" : 18369.668992250245,
+                "95.0" : 18383.502108539105,
+                "99.0" : 18383.502108539105,
+                "99.9" : 18383.502108539105,
+                "99.99" : 18383.502108539105,
+                "99.999" : 18383.502108539105,
+                "99.9999" : 18383.502108539105,
+                "100.0" : 18383.502108539105
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    18302.910717930125,
+                    18292.943649503384,
+                    18208.359337149115,
+                    18268.289561158523,
+                    18119.464584707457
+                ],
+                [
+                    18360.44691472434,
+                    18320.408183793475,
+                    18262.495627713037,
+                    18266.348246457612,
+                    18323.59563572733
+                ],
+                [
+                    18328.28904443915,
+                    18286.065922237438,
+                    18383.502108539105,
+                    18345.634829371425,
+                    18360.039483487606
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

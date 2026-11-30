@@ -1,0 +1,28 @@
+BASE="./streamalg/Run2/slowdown/casePlus"
+JAR="./bencher-0.5.0-all.jar"
+
+# 1. Conversione da JSON a CSV con Bencher
+echo "Fase 1: Conversione JSON -> CSV con Bencher..."
+java -jar "$JAR" -p "streamalg" -pv 1.0.0 -i m1 -t 1 -out "$BASE/casePlus_baseline.csv" trans jmhResult -f "$BASE/casePlus_baseline.json"
+# java -jar "$JAR" -p "streamalg" -pv 1.0.0 -i m1 -t 1 -out "$BASE/casePlus_slowdown_10%.csv" trans jmhResult -f "$BASE/casePlus_slowdown_10%.json"
+java -jar "$JAR" -p "streamalg" -pv 1.0.0 -i m1 -t 1 -out "$BASE/casePlus_slowdown_error.csv" trans jmhResult -f "$BASE/casePlus_slowdown_error.json"
+
+# 2. Processamento e pulizia dei file CSV nel loop
+echo "Fase 2: Pulizia e ordinamento dei CSV..."
+for f in casePlus_baseline          casePlus_slowdown_error # casePlus_slowdown_10%         
+         ; do
+    (head -1 "$BASE/$f.csv"; tail -n +2 "$BASE/$f.csv" | sort) \
+    | sed 's/\([0-9]\),\([0-9]\)/\1.\2/g' \
+    > "$BASE/${f}_ready.csv"
+done
+
+# 3. Analisi delle variazioni di performance con PA
+echo "Fase 3: Analisi con il tool PA..."
+# pa "$BASE/casePlus_baseline_ready.csv" "$BASE/casePlus_slowdown_10%_ready.csv" > "$BASE/casePlus_pa_10%.csv"
+pa "$BASE/casePlus_baseline_ready.csv" "$BASE/casePlus_slowdown_error_ready.csv" > "$BASE/casePlus_pa_error.csv"
+
+# 4. Pulizia finale dei file intermedi _ready.csv
+echo "Fase 4: Rimozione file intermedi _ready.csv..."
+rm "$BASE/casePlus_baseline_ready.csv"    "$BASE/casePlus_slowdown_error_ready.csv" #  
+
+echo "Pipeline completata con successo per casePlus!"

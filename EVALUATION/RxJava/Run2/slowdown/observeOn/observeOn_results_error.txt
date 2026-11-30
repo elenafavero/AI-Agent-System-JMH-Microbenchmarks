@@ -1,0 +1,9 @@
+--- STATYSTICAL ANALYSIS (Bootstrap): Threshold 5% ---
+
+Benchmark: observeOn
+Configuration: [itemCount=10]
+ -> Original Mean: 34986.10 ops/s | Mutated Mean: 29979.63 ops/s
+ -> 99% RCI: [0.8262, 0.8895]
+ -> Bug Size: 11.05%
+VERDICT -> [KILLED]  The benchmark is sensitive to the mutant!
+------------------------------------------------------------

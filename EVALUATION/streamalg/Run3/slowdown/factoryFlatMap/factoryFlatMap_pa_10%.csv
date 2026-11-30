@@ -1,0 +1,15 @@
+#Execute CIs:
+# cmd = Detection
+# number of cores = 10
+# bootstrap simulations = 10000
+# significance levels = [0.01]
+# statistic = Mean
+# include statistic in output = false
+# invocation sampling = Mean
+# transformer 1 = ID
+# transformer 2 = ID
+# files 1 = [./streamalg/Run3/slowdown/factoryFlatMap/factoryFlatMap_baseline_ready.csv]
+# files 2 = [./streamalg/Run3/slowdown/factoryFlatMap/factoryFlatMap_slowdown_10%_ready.csv]
+
+streams.factories.PullFactoryFlatmap_WithFunctionApp.flatMap;;innerItemCount=2,itemCount=10;7.129961e+06;7.506394e+06;0.99;3.973062e+06;4.148593e+06;0.99;5.503248e-01;5.642974e-01;0.99
+#Total execution took 15.331542ms

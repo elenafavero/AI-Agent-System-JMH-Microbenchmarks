@@ -1,0 +1,16 @@
+project;commit;benchmark;params;instance;trial;fork;iteration;mode;unit;value_count;value
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;1;1;thrpt;ops/s;1;7,787263e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;1;2;thrpt;ops/s;1;7,788245e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;1;3;thrpt;ops/s;1;7,785229e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;1;4;thrpt;ops/s;1;7,773395e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;1;5;thrpt;ops/s;1;7,782896e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;2;1;thrpt;ops/s;1;7,788494e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;2;2;thrpt;ops/s;1;7,780569e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;2;3;thrpt;ops/s;1;7,792509e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;2;4;thrpt;ops/s;1;7,784765e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;2;5;thrpt;ops/s;1;7,780055e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;3;1;thrpt;ops/s;1;7,644028e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;3;2;thrpt;ops/s;1;7,761756e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;3;3;thrpt;ops/s;1;7,770179e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;3;4;thrpt;ops/s;1;7,770826e+07
+t-digest;1.0.0;com.tdunning.math.stats.MergingDigestQuantile_WithDouble.quantile;compression=50.0,itemCount=100,q=0.01;m1;1;3;5;thrpt;ops/s;1;7,760938e+07
